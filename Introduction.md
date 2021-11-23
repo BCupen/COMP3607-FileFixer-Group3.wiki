@@ -1,8 +1,8 @@
-# Team Members
-Amirah Ali
-Brittney Cupen
-Daniel Herbert
-Tamia-Ashley Tuitt
+## Team Members
+* Amirah Ali
+* Brittney Cupen
+* Daniel Herbert
+* Tamia-Ashley Tuitt
 
 
 On the myelearning platform, the lectures found that the naming convention used by the platform was inefficient and difficult to decipher. When a file is downloaded, it is automatically renamed by myelearning using the naming convention(convention1) as depicted below:
