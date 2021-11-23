@@ -15,3 +15,5 @@
 * [Java Extension](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack)
 
 ## Application Development
+![FileFixer.java](https://github.com/BCupen/COMP3607-FileFixer-Group3/blob/main/Documentation/main.jpeg)
+__Image of FileFixer.java__
