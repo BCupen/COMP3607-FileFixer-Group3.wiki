@@ -1,4 +1,6 @@
 ## UML Class Diagram
+![File Fixer Class Diagram](https://drive.google.com/file/d/182vHmLb700MtUOAXXfRG-anaTC5FLDp0/view?usp=sharing)
+
 The image below shows the class diagram for this solution.
 
 
