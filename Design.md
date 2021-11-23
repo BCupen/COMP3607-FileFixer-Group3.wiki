@@ -1,7 +1,7 @@
 ## UML Class Diagram
 
 The image below shows the class diagram for this solution.
-![File Fixer Class Diagram](C:\Users\Amirah\OneDrive\Desktop\Project - Page 1-1.jpg)
+![File Fixer Class Diagram](https://github.com/BCupen/COMP3607-FileFixer-Group3/blob/main/FileFixer%20Class%20Diagram.jpg)
 
 ## Adherence to SOLID Design Principles
 **Single-Responsibility**: Within this program, all classes are given one responsibility, thus adhering to the single responsibility principle. By doing so it promotes loose coupling among the classes. This can be where the FileCollector class is given the responsibility which is to gather the necessary files that are to be renamed within a specified directory. The FileSaver class is given the task to save all the renamed files in a specified directory, whilst the FileProcessor class is given the overall task of renaming each file. The FileProcessor is composed of subclasses that each have the task of renaming the file based on a certain naming convention.
