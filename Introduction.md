@@ -1,8 +1,8 @@
 ## Team Members
-* Amirah Ali
-* Brittney Cupen
-* Daniel Herbert
-* Tamia-Ashley Tuitt
+* Amirah Ali 816020184
+* Brittney Cupen 816022438
+* Daniel Herbert 816021155
+* Tamia-Ashley Tuitt 816021561
 
 ## Project Scope
 
