@@ -17,3 +17,15 @@
 ## Application Development
 ![FileFixer.java](https://github.com/BCupen/COMP3607-FileFixer-Group3/blob/main/Documentation/main.jpeg)
 __Image of FileFixer.java__
+
+![FileRenamerFacade.java](https://github.com/BCupen/COMP3607-FileFixer-Group3/blob/main/Documentation/WhatsApp%20Image%202021-11-23%20at%206.17.26%20PM.jpeg)
+__Image of the Facade class__
+
+![All Classes](https://github.com/BCupen/COMP3607-FileFixer-Group3/blob/main/Documentation/WhatsApp%20Image%202021-11-23%20at%206.17.28%20PM.jpeg)
+__Image of all classes within the project__
+
+## Test
+![Test Sample](https://github.com/BCupen/COMP3607-FileFixer-Group3/blob/main/Documentation/WhatsApp%20Image%202021-11-23%20at%206.18.14%20PM.jpeg)
+__Image of sample files before renaming__
+
+![Test Sample Results]()
