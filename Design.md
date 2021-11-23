@@ -1,4 +1,6 @@
 ## UML Class Diagram
+The image below shows the class diagram for this solution.
+
 
 ## Adherence to SOLID Design Principles
 **Single-Responsibility**: Within this program, all classes are given one responsibility, thus adhering to the single responsibility principle. By doing so it promotes loose coupling among the classes. This can be where the FileCollector class is given the responsibility which is to gather the necessary files that are to be renamed within a specified directory. The FileSaver class is given the task to save all the renamed files in a specified directory, whilst the FileProcessor class is given the overall task of renaming each file. The FileProcessor is composed of subclasses that each have the task of renaming the file based on a certain naming convention.
