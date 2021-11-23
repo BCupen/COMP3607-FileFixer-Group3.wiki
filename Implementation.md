@@ -22,11 +22,11 @@ __Image of FileFixer.java__
 __Image of the Facade class__
 
 ![All Classes](https://github.com/BCupen/COMP3607-FileFixer-Group3/blob/main/Documentation/WhatsApp%20Image%202021-11-23%20at%206.17.28%20PM.jpeg)
-__ Image of all classes within the project __
+__Image of all classes within the project__
 
 ## Test
 ![Test Sample](https://github.com/BCupen/COMP3607-FileFixer-Group3/blob/main/Documentation/WhatsApp%20Image%202021-11-23%20at%206.18.14%20PM.jpeg)
-__ Image of sample files before renaming __
+__Image of sample files before renaming__
 
 ![Test Sample Results](https://github.com/BCupen/COMP3607-FileFixer-Group3/blob/main/Documentation/WhatsApp%20Image%202021-11-23%20at%206.31.06%20PM.jpeg)
-__ Image of renamed files __
+__Image of renamed files__
