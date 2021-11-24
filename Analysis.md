@@ -10,3 +10,5 @@ The program should be able to accept .pdf, .csv and .zip files from the path/loc
 * The system renames those files and stores them in a new folder (renamedfiles).
 * The system renames these files to follow a naming convention given.
 * The system checks whether a submission is missing and records which submission is missing.
+
+# Use Cases
