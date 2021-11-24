@@ -12,3 +12,7 @@ The program should be able to accept .pdf, .csv and .zip files from the path/loc
 * The system checks whether a submission is missing and records which submission is missing.
 
 # Use Cases
+**Use Case**: Rename Files
+**Actors** : User, fileFixer
+**Type** : Primary
+**Description**: The User either  places the zipped file(s) containing the csv file and the marked up assignment files into the filesToRename folder or places a folder containing the zipped file(s) into the filesToRename folder. The User then executes the main class (fileFixer.java). The fileFixer then runs through the filesToRename folder and creates a renamedFiles folder nested within the origin folder and the filesToRename folder. The fileFixer also creates a missingSubmissions text file nested within the origin folder and the filesToRename folder if there are any missing submissions.
